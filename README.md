@@ -1,6 +1,6 @@
 ## What this project is about
 
-A neuron's shape is not random — it is its function, made visible. A neuron with thousands of branching dendrites can integrate input from thousands of sources simultaneously. A simple neuron with a compact dendritic tree processes far less. This project asks: how much more complex are pyramidal neurons (the brain's long-range excitatory workhorses) than granule cells (compact, local processors) — and does this difference hold across mammals, from mice to humans?
+A neuron's shape is not random, it is its function, made visible. A neuron with thousands of branching dendrites can integrate input from thousands of sources simultaneously. A simple neuron with a compact dendritic tree processes far less. This project asks: how much more complex are pyramidal neurons (the brain's long-range excitatory workhorses) than granule cells (compact, local processors) and does this difference hold across mammals, from mice to humans?
 
 Using open reconstruction data from NeuroMorpho.org, I analyzed 88 neurons across two cell types and four species, produced four publication-quality figures, and ran statistical tests confirming the differences are significant.
 
@@ -71,11 +71,11 @@ jupyter notebook neuromorpho_project.ipynb
 
 ## What I learned
 
-Dendritic morphology is not just a structural curiosity — it is the physical substrate of neural computation. The double-peaked Sholl profile of pyramidal neurons reflects a real functional division: basal dendrites integrate local, bottom-up input while the apical tuft integrates long-range, top-down signals. Human pyramidal neurons sustain this apical tuft at greater distances from the soma than mouse neurons, which may contribute to greater capacity for integrating contextual and predictive signals.
+The double-peaked Sholl profile of pyramidal neurons reflects a real functional division: basal dendrites integrate local, bottom-up input while the apical tuft integrates long-range, top-down signals. Human pyramidal neurons sustain this apical tuft at greater distances from the soma than mouse neurons, which may contribute to greater capacity for integrating contextual and predictive signals.
 
-Granule cells taught me the opposite lesson: simplicity is not a deficit. Their compact, precise dendritic trees are optimized for pattern separation — keeping similar memories distinct — and that function may actually require less integration, not more.
+Granule cells taught me that simplicity is not a deficit. Their compact, precise dendritic trees are optimized for pattern separation, keeping similar memories distinct and that function may actually require less integration, not more.
 
-The cross-species comparison also challenged me to think carefully about what morphological differences between humans and rodents actually mean. More complex is not simply better — it is differently adapted. Evolution does not optimize for general intelligence; it optimizes for survival in specific environments.
+The cross-species comparison also challenged me to think carefully about what morphological differences between humans and rodents actually mean. More complex is not simply better, it is differently adapted. Evolution does not optimize for general intelligence; it optimizes for survival in specific environments.
 
 ---
 
